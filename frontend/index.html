@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartShop AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-icon">S</div>
+      <div>
+        <h1>SmartShop Assistant</h1>
+        <p><span class="online-dot"></span> AI customer support</p>
+      </div>
+      <button id="clearBtn" class="clear-btn" title="Clear conversation">Clear</button>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="message bot">
+        <div class="avatar">S</div>
+        <div class="bubble">
+          <strong>Welcome to SmartShop! 👋</strong>
+          <p>I'm your AI shopping assistant. Ask me about shipping, payment, returns, or order tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="suggestions">
+      <button class="suggestion">What are your shipping fees?</button>
+      <button class="suggestion">What is your return policy?</button>
+      <button class="suggestion">What payment methods do you accept?</button>
+    </div>
+
+    <form id="chatForm" class="composer">
+      <input id="messageInput" type="text" placeholder="Type your message..." autocomplete="off" maxlength="1000" required />
+      <button id="sendBtn" type="submit" aria-label="Send message">➤</button>
+    </form>
+    <footer>SmartShop demo • Do not share passwords or payment details</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
